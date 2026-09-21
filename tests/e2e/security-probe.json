@@ -1,0 +1,114 @@
+{
+  "at": "2026-09-16T16:29:18.555Z",
+  "title": "AI Guard — extension-level security probe",
+  "passed": 21,
+  "total": 21,
+  "notes": [],
+  "results": [
+    {
+      "name": "service worker is up before the attack",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rejected or handled safely: unknown type",
+      "ok": true,
+      "detail": "{\"ok\":false,\"error\":\"Unknown request type: definitely.not.a.real.type\",\"data\":null}"
+    },
+    {
+      "name": "rejected or handled safely: empty type",
+      "ok": true,
+      "detail": "{\"ok\":false,\"error\":\"Unknown request type: \",\"data\":null}"
+    },
+    {
+      "name": "rejected or handled safely: type with path traversal",
+      "ok": true,
+      "detail": "{\"ok\":false,\"error\":\"Unknown request type: ../../settings.get\",\"data\":null}"
+    },
+    {
+      "name": "rejected or handled safely: missing payload",
+      "ok": true,
+      "detail": "{\"ok\":true,\"error\":null,\"data\":\"has-data\"}"
+    },
+    {
+      "name": "rejected or handled safely: payload is a string",
+      "ok": true,
+      "detail": "{\"ok\":false,\"error\":\"Cannot read properties of undefined (reading 'trim')\",\"data\":null}"
+    },
+    {
+      "name": "rejected or handled safely: payload is an array",
+      "ok": true,
+      "detail": "{\"ok\":false,\"error\":\"Cannot read properties of undefined (reading 'trim')\",\"data\":null}"
+    },
+    {
+      "name": "rejected or handled safely: payload is a number",
+      "ok": true,
+      "detail": "{\"ok\":false,\"error\":\"Cannot read properties of undefined (reading 'length')\",\"data\":null}"
+    },
+    {
+      "name": "Object.prototype not polluted in the UI page",
+      "ok": true,
+      "detail": "{\"pwned\":false,\"ctor\":false}"
+    },
+    {
+      "name": "worker still alive after pollution attempt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "XSS payload did not execute in the dashboard",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "name": "no live <img onerror>/<svg onload> nodes rendered",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "2 MB audit.run handled without crashing the worker",
+      "ok": true,
+      "detail": "{\"ok\":true,\"error\":null,\"data\":\"has-data\"}"
+    },
+    {
+      "name": "oversized facts.add handled without crashing the worker",
+      "ok": true,
+      "detail": "{\"ok\":true,\"error\":null,\"data\":\"has-data\"}"
+    },
+    {
+      "name": "worker answers a normal request afterwards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no hostile citation target is reported as reachable",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "fetcher never treats loopback / link-local / private / file / data URLs as usable sources",
+      "ok": true,
+      "detail": "6 blocked, 4 not http(s), 0 errors"
+    },
+    {
+      "name": "http(s) private/loopback targets are explicitly flagged as malformed, not ignored",
+      "ok": true,
+      "detail": "[\"http://127.0.0.1:9/ → blocked\",\"http://localhost:8080/ → blocked\",\"http://169.254.169.254/latest/meta-data/ → blocked\",\"http://192.168.1.1/ → blocked\",\"http://10.0.0.1/ → blocked\",\"http://[::1]:9/ → blocked\"]"
+    },
+    {
+      "name": "no uncaught exceptions in the service worker",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "service worker alive at the end",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audit history intact after the attack run",
+      "ok": true,
+      "detail": "12 records"
+    }
+  ]
+}

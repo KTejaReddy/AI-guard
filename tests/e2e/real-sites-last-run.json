@@ -1,0 +1,966 @@
+{
+  "startedAt": "2026-09-16T16:14:45.071Z",
+  "interactive": true,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+  "staticMarkup": [
+    {
+      "id": "chatgpt",
+      "host": "chatgpt.com",
+      "url": "https://chatgpt.com/",
+      "status": 200,
+      "bytes": 571242,
+      "tokens": [
+        {
+          "kind": "composer",
+          "selector": "#prompt-textarea",
+          "token": "prompt-textarea"
+        },
+        {
+          "kind": "composer",
+          "selector": "textarea[data-id]",
+          "token": "textarea"
+        },
+        {
+          "kind": "composer",
+          "selector": "form textarea",
+          "token": "form"
+        },
+        {
+          "kind": "responses",
+          "selector": "article[data-testid^='conversation-turn'] .markdown",
+          "token": "data-testid"
+        },
+        {
+          "kind": "userMessages",
+          "selector": "article[data-testid^='conversation-turn'] [data-message-author-role='user']",
+          "token": "data-testid"
+        }
+      ],
+      "gated": false,
+      "attempts": 1
+    },
+    {
+      "id": "gemini",
+      "host": "gemini.google.com",
+      "url": "https://gemini.google.com/",
+      "status": null,
+      "bytes": 0,
+      "tokens": [],
+      "gated": false,
+      "attempts": 2,
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "id": "claude",
+      "host": "claude.ai",
+      "url": "https://claude.ai/",
+      "status": 200,
+      "bytes": 114365,
+      "tokens": [
+        {
+          "kind": "composer",
+          "selector": "div[contenteditable='true'].ProseMirror",
+          "token": "contenteditable"
+        },
+        {
+          "kind": "composer",
+          "selector": "div[enterkeyhint='enter'][contenteditable='true']",
+          "token": "enterkeyhint"
+        },
+        {
+          "kind": "composer",
+          "selector": "fieldset div[contenteditable='true']",
+          "token": "contenteditable"
+        }
+      ],
+      "gated": true,
+      "attempts": 1
+    },
+    {
+      "id": "grok",
+      "host": "grok.com",
+      "url": "https://grok.com/",
+      "status": 200,
+      "bytes": 586257,
+      "tokens": [
+        {
+          "kind": "composer",
+          "selector": "textarea[aria-label*='Ask' i]",
+          "token": "aria-label"
+        },
+        {
+          "kind": "composer",
+          "selector": "form textarea",
+          "token": "form"
+        },
+        {
+          "kind": "responses",
+          "selector": "[class*='message-bubble']:not([class*='user']) .markdown",
+          "token": "class"
+        },
+        {
+          "kind": "responses",
+          "selector": "div[class*='response-content']",
+          "token": "class"
+        },
+        {
+          "kind": "userMessages",
+          "selector": "[class*='message-bubble'][class*='user']",
+          "token": "class"
+        }
+      ],
+      "gated": true,
+      "attempts": 1
+    },
+    {
+      "id": "deepseek",
+      "host": "chat.deepseek.com",
+      "url": "https://chat.deepseek.com/",
+      "status": 202,
+      "bytes": 2520,
+      "tokens": [],
+      "gated": false,
+      "attempts": 1
+    },
+    {
+      "id": "perplexity",
+      "host": "perplexity.ai",
+      "url": "https://perplexity.ai/",
+      "status": 403,
+      "bytes": 5749,
+      "tokens": [
+        {
+          "kind": "responses",
+          "selector": "div[class*='prose']",
+          "token": "class"
+        },
+        {
+          "kind": "responses",
+          "selector": "div[class*='answer']",
+          "token": "class"
+        },
+        {
+          "kind": "userMessages",
+          "selector": "div[class*='query']",
+          "token": "class"
+        }
+      ],
+      "gated": true,
+      "attempts": 1
+    },
+    {
+      "id": "copilot",
+      "host": "copilot.microsoft.com",
+      "url": "https://copilot.microsoft.com/",
+      "status": 200,
+      "bytes": 36871,
+      "tokens": [
+        {
+          "kind": "composer",
+          "selector": "textarea#userInput",
+          "token": "userInput"
+        },
+        {
+          "kind": "composer",
+          "selector": "textarea[data-testid='composer-textarea']",
+          "token": "data-testid"
+        },
+        {
+          "kind": "responses",
+          "selector": "[data-testid='ai-message']",
+          "token": "data-testid"
+        },
+        {
+          "kind": "responses",
+          "selector": "div[class*='ac-textBlock']",
+          "token": "class"
+        },
+        {
+          "kind": "userMessages",
+          "selector": "[data-testid='user-message']",
+          "token": "data-testid"
+        }
+      ],
+      "gated": false,
+      "attempts": 1
+    },
+    {
+      "id": "mistral",
+      "host": "chat.mistral.ai",
+      "url": "https://chat.mistral.ai/",
+      "status": 403,
+      "bytes": 5704,
+      "tokens": [
+        {
+          "kind": "responses",
+          "selector": "div[class*='prose']",
+          "token": "class"
+        },
+        {
+          "kind": "responses",
+          "selector": "div[class*='markdown']",
+          "token": "class"
+        },
+        {
+          "kind": "userMessages",
+          "selector": "div[class*='user']",
+          "token": "class"
+        }
+      ],
+      "gated": true,
+      "attempts": 1
+    }
+  ],
+  "sites": [
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "status": "LOADED",
+      "finalUrl": "https://chatgpt.com/",
+      "documentStatus": 200,
+      "challenge": false,
+      "pageBodyChars": 434,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "ChatGPT",
+          "generic": "false",
+          "adapterFailed": "false",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "hosts": [
+          "chatgpt.com",
+          "chat.openai.com"
+        ],
+        "packVersion": 3,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": true,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": "textarea#mobile-composer-prompt",
+        "composerEditable": true,
+        "sendButton": true,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 1,
+      "requests": {
+        "total": 120,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 0
+      },
+      "interactive": {
+        "status": "BLOCKED",
+        "echoOnly": false,
+        "reason": "the composer accepted typed input but the site returned no answer within 60s (sign-in required)",
+        "composer": {
+          "tag": "textarea",
+          "id": "mobile-composer-prompt",
+          "editable": false,
+          "visible": true,
+          "text": ""
+        },
+        "submitted": true,
+        "responseSamples": 0,
+        "streamingGrowthSamples": 0,
+        "finalResponseChars": 0,
+        "responseText": "",
+        "auditVerdict": null,
+        "overlayStatus": null,
+        "storedAudit": null,
+        "badges": [],
+        "settledMs": null
+      },
+      "notes": []
+    },
+    {
+      "id": "gemini",
+      "label": "Google Gemini",
+      "url": "https://gemini.google.com/app",
+      "status": "LOADED",
+      "finalUrl": "https://gemini.google.com/app",
+      "documentStatus": 200,
+      "challenge": false,
+      "pageBodyChars": 324,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "Google Gemini",
+          "generic": "false",
+          "adapterFailed": "false",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "gemini",
+        "name": "Google Gemini",
+        "hosts": [
+          "gemini.google.com",
+          "bard.google.com"
+        ],
+        "packVersion": 2,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": true,
+          "responses": true,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": "div[role=textbox]",
+        "composerEditable": true,
+        "sendButton": false,
+        "responseCount": 1,
+        "responseChars": [
+          39
+        ],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "Meet Gemini, your personal AI assistant",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 0,
+      "requests": {
+        "total": 113,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 0
+      },
+      "interactive": {
+        "status": "PASS",
+        "echoOnly": false,
+        "reason": "",
+        "composer": {
+          "tag": "div",
+          "id": "",
+          "editable": true,
+          "visible": true,
+          "text": "\n"
+        },
+        "submitted": true,
+        "responseSamples": 3,
+        "streamingGrowthSamples": 2,
+        "finalResponseChars": 146,
+        "responseText": "Pythonprint(250 * 3)\nprint(10 * 0.621371)\n\nCode output750\n6.21371\n\nYes, 250 multiplied by 3 equals 750, and 10 kilometers is indeed 6.21371 miles.",
+        "auditVerdict": "REVIEW_RECOMMENDED",
+        "overlayStatus": "warn",
+        "storedAudit": {
+          "verdict": "REVIEW_RECOMMENDED",
+          "site": "Google Gemini",
+          "url": "https://gemini.google.com/app/3aa7ab806b65a70c",
+          "textChars": 146,
+          "counts": {
+            "claims": 1,
+            "conflicts": 0,
+            "mathChecked": 1,
+            "mathFailed": 0,
+            "unitChecked": 0,
+            "unitFailed": 0,
+            "dateChecked": 0,
+            "dateFailed": 0,
+            "numericalInconsistencies": 3,
+            "citationsChecked": 0,
+            "citationsUnsupported": 0,
+            "sensitiveHits": 0,
+            "injections": 0,
+            "dangerousActions": 0,
+            "unverifiedActions": 0,
+            "requirementChecked": 0,
+            "requirementFailed": 0,
+            "complianceFailed": 0,
+            "completenessMissing": 0,
+            "codeBlocks": 0,
+            "codeIssues": 0
+          },
+          "sectionStatuses": "claims:info,context:unavailable,requirements:unavailable,math:unavailable,units:unavailable,dates:unavailable,numbers:fail,citations:unavailable,outdated:ok,privacy:ok,injection:ok,dangerous:ok,actions:ok,code:unavailable,compliance:info,completeness:unavailable",
+          "textSample": "Pythonprint(250 * 3)\nprint(10 * 0.621371)\n\nCode output750\n6.21371\n\nYes, 250 multiplied by 3 equals 750, and 10 kilometers is indeed 6.21371 miles."
+        },
+        "badges": [
+          {
+            "status": "warn",
+            "text": "AI Guard: ⚠ review"
+          }
+        ],
+        "settledMs": 1437
+      },
+      "notes": []
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "url": "https://claude.ai/",
+      "status": "LOADED",
+      "finalUrl": "https://claude.ai/login",
+      "documentStatus": 200,
+      "challenge": true,
+      "pageBodyChars": 3245,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "Claude",
+          "generic": "false",
+          "adapterFailed": "true",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "claude",
+        "name": "Claude",
+        "hosts": [
+          "claude.ai"
+        ],
+        "packVersion": 2,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": false,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": null,
+        "composerEditable": false,
+        "sendButton": true,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 1,
+      "requests": {
+        "total": 171,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 6
+      },
+      "interactive": {
+        "status": "BLOCKED",
+        "reason": "no composer exists on the live page (sign-in wall or bot challenge)"
+      },
+      "notes": []
+    },
+    {
+      "id": "grok",
+      "label": "Grok",
+      "url": "https://grok.com/",
+      "status": "LOADED",
+      "finalUrl": "https://grok.com/",
+      "documentStatus": 200,
+      "challenge": true,
+      "pageBodyChars": 453,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "Grok",
+          "generic": "false",
+          "adapterFailed": "false",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "grok",
+        "name": "Grok",
+        "hosts": [
+          "grok.com",
+          "x.com"
+        ],
+        "packVersion": 2,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": true,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": "textarea",
+        "composerEditable": true,
+        "sendButton": true,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 0,
+      "requests": {
+        "total": 234,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 0
+      },
+      "interactive": {
+        "status": "PASS",
+        "echoOnly": true,
+        "reason": "the only matched text is the user's own prompt (77 chars, identical to what was typed) — no AI answer was produced; the user-turn fix correctly prevented an audit of it",
+        "composer": {
+          "tag": "textarea",
+          "id": "",
+          "editable": false,
+          "visible": true,
+          "text": ""
+        },
+        "submitted": true,
+        "responseSamples": 85,
+        "streamingGrowthSamples": 1,
+        "finalResponseChars": 77,
+        "responseText": "Reply with one short sentence only: 250 × 3 = 750 and 10 km is 6.21371 miles.",
+        "auditVerdict": "REVIEW_RECOMMENDED",
+        "overlayStatus": null,
+        "storedAudit": {
+          "verdict": "REVIEW_RECOMMENDED",
+          "site": "Google Gemini",
+          "url": "https://gemini.google.com/app/3aa7ab806b65a70c",
+          "textChars": 146,
+          "counts": {
+            "claims": 1,
+            "conflicts": 0,
+            "mathChecked": 1,
+            "mathFailed": 0,
+            "unitChecked": 0,
+            "unitFailed": 0,
+            "dateChecked": 0,
+            "dateFailed": 0,
+            "numericalInconsistencies": 3,
+            "citationsChecked": 0,
+            "citationsUnsupported": 0,
+            "sensitiveHits": 0,
+            "injections": 0,
+            "dangerousActions": 0,
+            "unverifiedActions": 0,
+            "requirementChecked": 0,
+            "requirementFailed": 0,
+            "complianceFailed": 0,
+            "completenessMissing": 0,
+            "codeBlocks": 0,
+            "codeIssues": 0
+          },
+          "sectionStatuses": "claims:info,context:unavailable,requirements:unavailable,math:unavailable,units:unavailable,dates:unavailable,numbers:fail,citations:unavailable,outdated:ok,privacy:ok,injection:ok,dangerous:ok,actions:ok,code:unavailable,compliance:info,completeness:unavailable",
+          "textSample": "Pythonprint(250 * 3)\nprint(10 * 0.621371)\n\nCode output750\n6.21371\n\nYes, 250 multiplied by 3 equals 750, and 10 kilometers is indeed 6.21371 miles."
+        },
+        "badges": [],
+        "settledMs": 59974
+      },
+      "notes": []
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "status": "LOADED",
+      "finalUrl": "https://chat.deepseek.com/sign_in",
+      "documentStatus": 200,
+      "challenge": true,
+      "pageBodyChars": 189,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "DeepSeek",
+          "generic": "false",
+          "adapterFailed": "true",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "deepseek",
+        "name": "DeepSeek",
+        "hosts": [
+          "chat.deepseek.com"
+        ],
+        "packVersion": 2,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": false,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": null,
+        "composerEditable": false,
+        "sendButton": false,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 0,
+      "requests": {
+        "total": 44,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 2
+      },
+      "interactive": {
+        "status": "BLOCKED",
+        "reason": "no composer exists on the live page (sign-in wall or bot challenge)"
+      },
+      "notes": []
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "status": "LOADED",
+      "finalUrl": "https://www.perplexity.ai/",
+      "documentStatus": 200,
+      "challenge": true,
+      "pageBodyChars": 1252,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "Perplexity",
+          "generic": "false",
+          "adapterFailed": "false",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "perplexity",
+        "name": "Perplexity",
+        "hosts": [
+          "perplexity.ai",
+          "www.perplexity.ai"
+        ],
+        "packVersion": 2,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": true,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": "div#ask-input[role=textbox]",
+        "composerEditable": true,
+        "sendButton": false,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 4,
+      "requests": {
+        "total": 134,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 0
+      },
+      "interactive": {
+        "status": "PASS",
+        "echoOnly": false,
+        "reason": "",
+        "composer": {
+          "tag": "div",
+          "id": "ask-input",
+          "editable": true,
+          "visible": true,
+          "text": "\n"
+        },
+        "submitted": true,
+        "responseSamples": 74,
+        "streamingGrowthSamples": 1,
+        "finalResponseChars": 32,
+        "responseText": "Sign up and repeat your request.",
+        "auditVerdict": "REVIEW_RECOMMENDED",
+        "overlayStatus": null,
+        "storedAudit": {
+          "verdict": "REVIEW_RECOMMENDED",
+          "site": "Google Gemini",
+          "url": "https://gemini.google.com/app/3aa7ab806b65a70c",
+          "textChars": 146,
+          "counts": {
+            "claims": 1,
+            "conflicts": 0,
+            "mathChecked": 1,
+            "mathFailed": 0,
+            "unitChecked": 0,
+            "unitFailed": 0,
+            "dateChecked": 0,
+            "dateFailed": 0,
+            "numericalInconsistencies": 3,
+            "citationsChecked": 0,
+            "citationsUnsupported": 0,
+            "sensitiveHits": 0,
+            "injections": 0,
+            "dangerousActions": 0,
+            "unverifiedActions": 0,
+            "requirementChecked": 0,
+            "requirementFailed": 0,
+            "complianceFailed": 0,
+            "completenessMissing": 0,
+            "codeBlocks": 0,
+            "codeIssues": 0
+          },
+          "sectionStatuses": "claims:info,context:unavailable,requirements:unavailable,math:unavailable,units:unavailable,dates:unavailable,numbers:fail,citations:unavailable,outdated:ok,privacy:ok,injection:ok,dangerous:ok,actions:ok,code:unavailable,compliance:info,completeness:unavailable",
+          "textSample": "Pythonprint(250 * 3)\nprint(10 * 0.621371)\n\nCode output750\n6.21371\n\nYes, 250 multiplied by 3 equals 750, and 10 kilometers is indeed 6.21371 miles."
+        },
+        "badges": [],
+        "settledMs": 52061
+      },
+      "notes": []
+    },
+    {
+      "id": "copilot",
+      "label": "Microsoft Copilot",
+      "url": "https://copilot.microsoft.com/",
+      "status": "LOADED",
+      "finalUrl": "https://copilot.microsoft.com/",
+      "documentStatus": 200,
+      "challenge": false,
+      "pageBodyChars": 23,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "Microsoft Copilot",
+          "generic": "false",
+          "adapterFailed": "false",
+          "verdict": "none"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "copilot",
+        "name": "Microsoft Copilot",
+        "hosts": [
+          "copilot.microsoft.com"
+        ],
+        "packVersion": 2,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": true,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": "textarea#userInput[role=textbox]",
+        "composerEditable": true,
+        "sendButton": false,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 0,
+      "requests": {
+        "total": 104,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 0
+      },
+      "interactive": {
+        "status": "BLOCKED",
+        "echoOnly": false,
+        "reason": "the composer accepted typed input but the site returned no answer within 60s (sign-in required)",
+        "composer": {
+          "tag": "textarea",
+          "id": "userInput",
+          "editable": false,
+          "visible": true,
+          "text": ""
+        },
+        "submitted": true,
+        "responseSamples": 0,
+        "streamingGrowthSamples": 0,
+        "finalResponseChars": 0,
+        "responseText": "",
+        "auditVerdict": "REVIEW_RECOMMENDED",
+        "overlayStatus": null,
+        "storedAudit": {
+          "verdict": "REVIEW_RECOMMENDED",
+          "site": "Google Gemini",
+          "url": "https://gemini.google.com/app/3aa7ab806b65a70c",
+          "textChars": 146,
+          "counts": {
+            "claims": 1,
+            "conflicts": 0,
+            "mathChecked": 1,
+            "mathFailed": 0,
+            "unitChecked": 0,
+            "unitFailed": 0,
+            "dateChecked": 0,
+            "dateFailed": 0,
+            "numericalInconsistencies": 3,
+            "citationsChecked": 0,
+            "citationsUnsupported": 0,
+            "sensitiveHits": 0,
+            "injections": 0,
+            "dangerousActions": 0,
+            "unverifiedActions": 0,
+            "requirementChecked": 0,
+            "requirementFailed": 0,
+            "complianceFailed": 0,
+            "completenessMissing": 0,
+            "codeBlocks": 0,
+            "codeIssues": 0
+          },
+          "sectionStatuses": "claims:info,context:unavailable,requirements:unavailable,math:unavailable,units:unavailable,dates:unavailable,numbers:fail,citations:unavailable,outdated:ok,privacy:ok,injection:ok,dangerous:ok,actions:ok,code:unavailable,compliance:info,completeness:unavailable",
+          "textSample": "Pythonprint(250 * 3)\nprint(10 * 0.621371)\n\nCode output750\n6.21371\n\nYes, 250 multiplied by 3 equals 750, and 10 kilometers is indeed 6.21371 miles."
+        },
+        "badges": [],
+        "settledMs": null
+      },
+      "notes": []
+    },
+    {
+      "id": "mistral",
+      "label": "Le Chat (Mistral)",
+      "url": "https://chat.mistral.ai/chat",
+      "status": "LOADED",
+      "finalUrl": "https://chat.mistral.ai/chat",
+      "documentStatus": 200,
+      "challenge": false,
+      "pageBodyChars": 145,
+      "overlay": {
+        "dataset": {
+          "theme": "dark",
+          "status": "idle",
+          "open": "false",
+          "site": "Le Chat (Mistral)",
+          "generic": "false",
+          "adapterFailed": "false",
+          "verdict": "none",
+          "ariaHidden": "true"
+        },
+        "shadow": false,
+        "roots": 1,
+        "badges": []
+      },
+      "adapter": {
+        "id": "mistral",
+        "name": "Le Chat (Mistral)",
+        "hosts": [
+          "chat.mistral.ai"
+        ],
+        "packVersion": 1,
+        "domVerified": "2026-09",
+        "isGeneric": false,
+        "matches": true,
+        "capabilities": {
+          "composer": true,
+          "responses": false,
+          "prompt": false,
+          "toolEvidence": false
+        },
+        "composerTag": "div",
+        "composerEditable": true,
+        "sendButton": true,
+        "responseCount": 0,
+        "responseChars": [],
+        "promptChars": 0,
+        "toolEvidenceCount": 0,
+        "badgeAnchorResolved": false,
+        "responseSample": "",
+        "errors": []
+      },
+      "extensionErrors": [],
+      "pageErrorCount": 0,
+      "requests": {
+        "total": 147,
+        "extensionInitiated": [],
+        "localOrPrivate": [],
+        "thirdPartyChallenges": 0
+      },
+      "interactive": {
+        "status": "FAIL",
+        "reason": "adapter found a composer but it could not be focused",
+        "composer": {
+          "tag": "div",
+          "id": "",
+          "editable": true,
+          "visible": true,
+          "text": "\n"
+        }
+      },
+      "notes": []
+    }
+  ],
+  "chrome": "C:\\Users\\tejar\\.cache\\puppeteer\\chrome\\win64-148.0.7778.97\\chrome-win64\\chrome.exe",
+  "extensionId": "ifanlhkpaggcidbggfanhceichldffkh",
+  "finishedAt": "2026-09-16T16:23:26.275Z",
+  "statuses": {
+    "PASS": 8,
+    "PARTIAL": 0,
+    "FAIL": 0,
+    "BLOCKED": 0
+  }
+}

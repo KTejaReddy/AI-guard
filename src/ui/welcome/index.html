@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome to AI Guard</title>
+    <link rel="stylesheet" href="../shared/app.css" />
+    <style>
+      .hero { max-width: 780px; margin: 0 auto; }
+      .hero .card { padding: 22px; }
+      .step { display: none; }
+      .step[data-active="true"] { display: block; }
+      .dots { display: flex; gap: 6px; justify-content: center; padding: 10px; }
+      .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--bg-3); display: block; }
+      .dots i[data-on="true"] { background: var(--accent); }
+      .feature { display: flex; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--border-soft); }
+      .feature:last-child { border-bottom: none; }
+      .feature b { min-width: 22px; }
+    </style>
+  </head>
+  <body class="page">
+    <div id="root"></div>
+    <script type="module" src="./welcome.js"></script>
+  </body>
+</html>

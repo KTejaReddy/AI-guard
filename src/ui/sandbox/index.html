@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Guard sandbox</title>
+    <link rel="stylesheet" href="../shared/app.css" />
+  </head>
+  <body class="page">
+    <div class="app">
+      <div class="wrap stack">
+        <div class="card">
+          <h3>AI Guard sandbox</h3>
+          <p>
+            This page runs JavaScript in an isolated Web Worker. It has no access to chrome.* APIs, the extension's
+            storage, your files or this page's DOM. Syntax checking and small experiments only — it is not a security
+            boundary against hostile native code, so never paste code you do not trust.
+          </p>
+          <p><small id="sandbox-status">Waiting for the dashboard…</small></p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./sandbox.js"></script>
+  </body>
+</html>

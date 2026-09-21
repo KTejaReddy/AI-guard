@@ -1,0 +1,25 @@
+/*
+ * AI Guard page-level stylesheet.
+ *
+ * The overlay itself lives in a closed shadow root, so this file only styles the
+ * evidence highlights AI Guard temporarily injects into the page and the inline
+ * audit badges. Everything is namespaced with `ag-` to avoid touching site CSS.
+ */
+
+mark.ag-hl {
+  background: rgba(255, 204, 77, 0.45) !important;
+  color: inherit !important;
+  border-radius: 3px !important;
+  padding: 0 2px !important;
+  box-shadow: 0 0 0 1px rgba(180, 121, 11, 0.5) inset;
+}
+
+button[data-ai-guard-badge="true"] {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  mark.ag-hl {
+    transition: none !important;
+  }
+}

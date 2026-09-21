@@ -1,0 +1,37 @@
+{
+  "name": "ai-guard",
+  "version": "1.1.0",
+  "description": "AI Guard - a deterministic, AI-independent reliability, memory, security, verification and token-efficiency layer for existing AI websites. Contains no AI model and calls no AI API.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "build:dev": "node scripts/build.mjs --dev",
+    "watch": "node scripts/build.mjs --watch",
+    "package": "node scripts/package.mjs",
+    "release": "npm run clean && npm run build && npm run package",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "node tests/e2e/run-e2e.mjs",
+    "test:adversarial": "npm run test:adversarial:engines && npm run test:adversarial:browser && npm run test:adversarial:citations",
+    "test:adversarial:engines": "node tests/adversarial/run-metrics.mjs",
+    "test:adversarial:browser": "node tests/adversarial/browser-matrix.mjs",
+    "test:adversarial:citations": "node tests/adversarial/citations-live.mjs",
+    "verify": "npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "fflate": "^0.8.2",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

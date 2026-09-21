@@ -1,0 +1,520 @@
+{
+  "at": "2026-09-16T16:23:26.298Z",
+  "title": "AI Guard — real-website live probe",
+  "passed": 55,
+  "total": 55,
+  "notes": [
+    "ChatGPT: BLOCKED — REAL SIGNED-IN SESSION REQUIRED — the composer accepted typed input but the site returned no answer within 60s (sign-in required)",
+    "Claude: BLOCKED — REAL SIGNED-IN SESSION REQUIRED — no composer exists on the live page (sign-in wall or bot challenge)",
+    "DeepSeek: BLOCKED — REAL SIGNED-IN SESSION REQUIRED — no composer exists on the live page (sign-in wall or bot challenge)",
+    "Microsoft Copilot: BLOCKED — REAL SIGNED-IN SESSION REQUIRED — the composer accepted typed input but the site returned no answer within 60s (sign-in required)",
+    "Le Chat (Mistral): NOT CONFIRMED — adapter found a composer but it could not be focused"
+  ],
+  "results": [
+    {
+      "name": "manifest version",
+      "ok": null,
+      "detail": "1.1.0"
+    },
+    {
+      "name": "declared host permissions",
+      "ok": null,
+      "detail": "12"
+    },
+    {
+      "name": "production manifest declares no test host (example.com)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ChatGPT",
+      "ok": null,
+      "detail": "HTTP 200, 571242 bytes, application markup, selector tokens present in served markup: composer:#prompt-textarea, composer:textarea[data-id], composer:form textarea, responses:article[data-testid^='conversation-turn'] .markdown, userMessages:article[data-testid^='conversation-turn'] [data-message-author-role='user']"
+    },
+    {
+      "name": "Google Gemini",
+      "ok": null,
+      "detail": "error: TypeError: fetch failed"
+    },
+    {
+      "name": "Claude",
+      "ok": null,
+      "detail": "HTTP 200, 114365 bytes, bot-challenge/login wall, selector tokens present in served markup: composer:div[contenteditable='true'].ProseMirror, composer:div[enterkeyhint='enter'][contenteditable='true'], composer:fieldset div[contenteditable='true']"
+    },
+    {
+      "name": "Grok",
+      "ok": null,
+      "detail": "HTTP 200, 586257 bytes, bot-challenge/login wall, selector tokens present in served markup: composer:textarea[aria-label*='Ask' i], composer:form textarea, responses:[class*='message-bubble']:not([class*='user']) .markdown, responses:div[class*='response-content'], userMessages:[class*='message-bubble'][class*='user']"
+    },
+    {
+      "name": "DeepSeek",
+      "ok": null,
+      "detail": "HTTP 202, 2520 bytes, application markup, selector tokens present in served markup: none (client-rendered)"
+    },
+    {
+      "name": "Perplexity",
+      "ok": null,
+      "detail": "HTTP 403, 5749 bytes, bot-challenge/login wall, selector tokens present in served markup: responses:div[class*='prose'], responses:div[class*='answer'], userMessages:div[class*='query']"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "ok": null,
+      "detail": "HTTP 200, 36871 bytes, application markup, selector tokens present in served markup: composer:textarea#userInput, composer:textarea[data-testid='composer-textarea'], responses:[data-testid='ai-message'], responses:div[class*='ac-textBlock'], userMessages:[data-testid='user-message']"
+    },
+    {
+      "name": "Le Chat (Mistral)",
+      "ok": null,
+      "detail": "HTTP 403, 5704 bytes, bot-challenge/login wall, selector tokens present in served markup: responses:div[class*='prose'], responses:div[class*='markdown'], userMessages:div[class*='user']"
+    },
+    {
+      "name": "every selector token found in served markup belongs to the adapter's own pack",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "chrome",
+      "ok": null,
+      "detail": "C:\\Users\\tejar\\.cache\\puppeteer\\chrome\\win64-148.0.7778.97\\chrome-win64\\chrome.exe"
+    },
+    {
+      "name": "extension id",
+      "ok": null,
+      "detail": "ifanlhkpaggcidbggfanhceichldffkh"
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED, document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://chatgpt.com/ (434 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"composerNode\":\"textarea#mobile-composer-prompt\",\"responsesFound\":0}"
+    },
+    {
+      "name": "ChatGPT: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ChatGPT: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "ChatGPT: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"ChatGPT\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "ChatGPT: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"ChatGPT\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "ChatGPT: host page still rendered its own content",
+      "ok": true,
+      "detail": "434 chars visible"
+    },
+    {
+      "name": "ChatGPT: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"BLOCKED\",\"echoOnly\":false,\"reason\":\"the composer accepted typed input but the site returned no answer within 60s (sign-in required)\",\"composer\":{\"tag\":\"textarea\",\"id\":\"mobile-composer-prompt\",\"editable\":false,\"visible\":true,\"text\":\"\"},\"submitted\":true,\"responseSamples\":0,\"streamingGrowthSamples\":0,\"finalResponseChars\":0,\"responseText\":\"\",\"auditVerdict\":null,\"overlayStatus\":null,\"storedAudit\":null,\"badges\":[],\"settledMs\":null}"
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED, document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://gemini.google.com/app (324 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":true,\"responses\":true,\"prompt\":false,\"composerNode\":\"div[role=textbox]\",\"responsesFound\":1}"
+    },
+    {
+      "name": "Google Gemini: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Google Gemini: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "Google Gemini: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Google Gemini\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "Google Gemini: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Google Gemini\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "Google Gemini: host page still rendered its own content",
+      "ok": true,
+      "detail": "324 chars visible"
+    },
+    {
+      "name": "Google Gemini: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":true,\"responses\":true,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"PASS\",\"echoOnly\":false,\"reason\":\"\",\"composer\":{\"tag\":\"div\",\"id\":\"\",\"editable\":true,\"visible\":true,\"text\":\"\\n\"},\"submitted\":true,\"responseSamples\":3,\"streamingGrowthSamples\":2,\"finalResponseChars\":146,\"responseText\":\"Pythonprint(250 * 3)\\nprint(10 * 0.621371)\\n\\nCode output750\\n6.21371\\n\\nYes, 250 multiplied by 3 equals 750, and 10 kilometers is indeed 6.21371 miles.\",\"auditVerdict\":\"REVIEW_RECOMMENDED\",\"overlayStatus\":\"warn\",\"storedAudit\":{\"verdict\":\"REVIEW_RECOMMENDED\",\"site\":\"Google"
+    },
+    {
+      "name": "Google Gemini: real prompt → real answer → automatic audit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED (bot challenge present), document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://claude.ai/login (3245 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":false,\"responses\":false,\"prompt\":false,\"composerNode\":null,\"responsesFound\":0}"
+    },
+    {
+      "name": "Claude: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Claude: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "Claude: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Claude\",\"generic\":\"false\",\"adapterFailed\":\"true\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "Claude: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Claude\",\"generic\":\"false\",\"adapterFailed\":\"true\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "Claude: host page still rendered its own content",
+      "ok": true,
+      "detail": "3245 chars visible"
+    },
+    {
+      "name": "Claude: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":false,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"BLOCKED\",\"reason\":\"no composer exists on the live page (sign-in wall or bot challenge)\"}"
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED (bot challenge present), document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://grok.com/ (453 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"composerNode\":\"textarea\",\"responsesFound\":0}"
+    },
+    {
+      "name": "Grok: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Grok: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "Grok: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Grok\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "Grok: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Grok\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "Grok: host page still rendered its own content",
+      "ok": true,
+      "detail": "453 chars visible"
+    },
+    {
+      "name": "Grok: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"PASS\",\"echoOnly\":true,\"reason\":\"the only matched text is the user's own prompt (77 chars, identical to what was typed) — no AI answer was produced; the user-turn fix correctly prevented an audit of it\",\"composer\":{\"tag\":\"textarea\",\"id\":\"\",\"editable\":false,\"visible\":true,\"text\":\"\"},\"submitted\":true,\"responseSamples\":85,\"streamingGrowthSamples\":1,\"finalResponseChars\":77,\"responseText\":\"Reply with one short sentence only: 250 × 3 = 750 and 10 km is 6.21371 miles.\",\"auditVerdict\":\"REVIEW_"
+    },
+    {
+      "name": "Grok: real prompt → real answer → automatic audit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED (bot challenge present), document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://chat.deepseek.com/sign_in (189 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":false,\"responses\":false,\"prompt\":false,\"composerNode\":null,\"responsesFound\":0}"
+    },
+    {
+      "name": "DeepSeek: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "DeepSeek: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "DeepSeek: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"DeepSeek\",\"generic\":\"false\",\"adapterFailed\":\"true\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "DeepSeek: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"DeepSeek\",\"generic\":\"false\",\"adapterFailed\":\"true\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "DeepSeek: host page still rendered its own content",
+      "ok": true,
+      "detail": "189 chars visible"
+    },
+    {
+      "name": "DeepSeek: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":false,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"BLOCKED\",\"reason\":\"no composer exists on the live page (sign-in wall or bot challenge)\"}"
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED (bot challenge present), document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://www.perplexity.ai/ (1252 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"composerNode\":\"div#ask-input[role=textbox]\",\"responsesFound\":0}"
+    },
+    {
+      "name": "Perplexity: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Perplexity: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "Perplexity: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Perplexity\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "Perplexity: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Perplexity\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "Perplexity: host page still rendered its own content",
+      "ok": true,
+      "detail": "1252 chars visible"
+    },
+    {
+      "name": "Perplexity: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"PASS\",\"echoOnly\":false,\"reason\":\"\",\"composer\":{\"tag\":\"div\",\"id\":\"ask-input\",\"editable\":true,\"visible\":true,\"text\":\"\\n\"},\"submitted\":true,\"responseSamples\":74,\"streamingGrowthSamples\":1,\"finalResponseChars\":32,\"responseText\":\"Sign up and repeat your request.\",\"auditVerdict\":\"REVIEW_RECOMMENDED\",\"overlayStatus\":null,\"storedAudit\":{\"verdict\":\"REVIEW_RECOMMENDED\",\"site\":\"Google Gemini\",\"url\":\"https://gemini.google.com/app/3aa7ab806b65a70c\",\"textChars\":146,\"counts\":{\"claims\":1,\"conflicts\":"
+    },
+    {
+      "name": "Perplexity: real prompt → real answer → automatic audit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED, document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://copilot.microsoft.com/ (23 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"composerNode\":\"textarea#userInput[role=textbox]\",\"responsesFound\":0}"
+    },
+    {
+      "name": "Microsoft Copilot: no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Microsoft Copilot: no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "Microsoft Copilot: AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Microsoft Copilot\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}}"
+    },
+    {
+      "name": "Microsoft Copilot: the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Microsoft Copilot\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\"}"
+    },
+    {
+      "name": "Microsoft Copilot: host page still rendered its own content",
+      "ok": true,
+      "detail": "23 chars visible"
+    },
+    {
+      "name": "Microsoft Copilot: adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"BLOCKED\",\"echoOnly\":false,\"reason\":\"the composer accepted typed input but the site returned no answer within 60s (sign-in required)\",\"composer\":{\"tag\":\"textarea\",\"id\":\"userInput\",\"editable\":false,\"visible\":true,\"text\":\"\"},\"submitted\":true,\"responseSamples\":0,\"streamingGrowthSamples\":0,\"finalResponseChars\":0,\"responseText\":\"\",\"auditVerdict\":\"REVIEW_RECOMMENDED\",\"overlayStatus\":null,\"storedAudit\":{\"verdict\":\"REVIEW_RECOMMENDED\",\"site\":\"Google Gemini\",\"url\":\"https://gemini.google.com/app"
+    },
+    {
+      "name": "outcome",
+      "ok": null,
+      "detail": "LOADED, document HTTP 200"
+    },
+    {
+      "name": "final url",
+      "ok": null,
+      "detail": "https://chat.mistral.ai/chat (145 chars visible)"
+    },
+    {
+      "name": "adapter capabilities on the live page",
+      "ok": null,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"composerNode\":\"div\",\"responsesFound\":0}"
+    },
+    {
+      "name": "Le Chat (Mistral): no extension-caused exception",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Le Chat (Mistral): no extension-initiated or localhost/private requests while browsing",
+      "ok": true,
+      "detail": "{\"extension\":0,\"local\":0}"
+    },
+    {
+      "name": "Le Chat (Mistral): AI Guard injected exactly one overlay host",
+      "ok": true,
+      "detail": "{\"roots\":1,\"dataset\":{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Le Chat (Mistral)\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\",\"ariaHidden\":\"true\"}}"
+    },
+    {
+      "name": "Le Chat (Mistral): the overlay's light-DOM mirror exposes status metadata only",
+      "ok": true,
+      "detail": "{\"theme\":\"dark\",\"status\":\"idle\",\"open\":\"false\",\"site\":\"Le Chat (Mistral)\",\"generic\":\"false\",\"adapterFailed\":\"false\",\"verdict\":\"none\",\"ariaHidden\":\"true\"}"
+    },
+    {
+      "name": "Le Chat (Mistral): host page still rendered its own content",
+      "ok": true,
+      "detail": "145 chars visible"
+    },
+    {
+      "name": "Le Chat (Mistral): adapter claims nothing that is not in the DOM",
+      "ok": true,
+      "detail": "{\"composer\":true,\"responses\":false,\"prompt\":false,\"toolEvidence\":false}"
+    },
+    {
+      "name": "interactive",
+      "ok": null,
+      "detail": "{\"status\":\"FAIL\",\"reason\":\"adapter found a composer but it could not be focused\",\"composer\":{\"tag\":\"div\",\"id\":\"\",\"editable\":true,\"visible\":true,\"text\":\"\\n\"}}"
+    },
+    {
+      "name": "per-site wall time (ms)",
+      "ok": null,
+      "detail": "{\"count\":8,\"min\":8774,\"p50\":112108,\"p95\":122539,\"max\":122539}"
+    },
+    {
+      "name": "service worker alive after visiting every site",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no extension exceptions across all sites",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "live PASS / PARTIAL / FAIL / BLOCKED",
+      "ok": null,
+      "detail": "8 / 0 / 0 / 0"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "at": "2026-09-16T15:29:22.259Z",
+  "observeMs": 8000,
+  "overhead": [
+    {
+      "page": "ChatGPT (chatgpt.com)",
+      "url": "https://chatgpt.com/",
+      "extensionOn": {
+        "injected": 1,
+        "extensionExpected": true,
+        "cpuMs": 153.74699999999999,
+        "scriptMs": 141.017,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "heapDeltaKb": 18927.1484375,
+        "nodes": 109,
+        "listeners": 32,
+        "layoutCount": 0,
+        "measurements": {
+          "before": {
+            "taskDuration": 0.000037,
+            "scriptDuration": 0,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0,
+            "heapUsed": 16907484,
+            "nodes": 109,
+            "listeners": 32,
+            "layoutCount": 0
+          },
+          "after": {
+            "taskDuration": 0.153784,
+            "scriptDuration": 0.141017,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0,
+            "heapUsed": 36288884,
+            "nodes": 109,
+            "listeners": 32,
+            "layoutCount": 0
+          }
+        }
+      },
+      "extensionOff": {
+        "injected": 0,
+        "extensionExpected": false,
+        "cpuMs": 136.765,
+        "scriptMs": 132.49,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "heapDeltaKb": 19091.55859375,
+        "nodes": 66,
+        "listeners": 15,
+        "layoutCount": 0,
+        "measurements": {
+          "before": {
+            "taskDuration": 0.000051,
+            "scriptDuration": 0,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0,
+            "heapUsed": 16383972,
+            "nodes": 66,
+            "listeners": 15,
+            "layoutCount": 0
+          },
+          "after": {
+            "taskDuration": 0.136816,
+            "scriptDuration": 0.13249,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0,
+            "heapUsed": 35933728,
+            "nodes": 66,
+            "listeners": 15,
+            "layoutCount": 0
+          }
+        }
+      },
+      "delta": {
+        "cpuMs": 17,
+        "scriptMs": 8.5,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "heapKb": -164.4,
+        "nodes": 43,
+        "listeners": 17
+      },
+      "cpuOverheadPercent": 12.4,
+      "cpuOverheadOfWallClockPercent": 0.21
+    },
+    {
+      "page": "Copilot (copilot.microsoft.com)",
+      "url": "https://copilot.microsoft.com/",
+      "extensionOn": {
+        "injected": 1,
+        "extensionExpected": true,
+        "cpuMs": 6.363,
+        "scriptMs": 3.09,
+        "layoutMs": 0,
+        "styleMs": 0.073,
+        "heapDeltaKb": 55.59765625,
+        "nodes": 939,
+        "listeners": 716,
+        "layoutCount": 0,
+        "measurements": {
+          "before": {
+            "taskDuration": 0.00007,
+            "scriptDuration": 0,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0,
+            "heapUsed": 60011124,
+            "nodes": 939,
+            "listeners": 716,
+            "layoutCount": 0
+          },
+          "after": {
+            "taskDuration": 0.006433,
+            "scriptDuration": 0.00309,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0.000073,
+            "heapUsed": 60068056,
+            "nodes": 939,
+            "listeners": 716,
+            "layoutCount": 0
+          }
+        }
+      },
+      "extensionOff": {
+        "injected": 0,
+        "extensionExpected": false,
+        "cpuMs": 15.04,
+        "scriptMs": 9.339,
+        "layoutMs": 0,
+        "styleMs": 0.07100000000000001,
+        "heapDeltaKb": 228.55078125,
+        "nodes": 960,
+        "listeners": 769,
+        "layoutCount": 0,
+        "measurements": {
+          "before": {
+            "taskDuration": 0.000059,
+            "scriptDuration": 0,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0,
+            "heapUsed": 60268636,
+            "nodes": 960,
+            "listeners": 761,
+            "layoutCount": 0
+          },
+          "after": {
+            "taskDuration": 0.015099,
+            "scriptDuration": 0.009339,
+            "layoutDuration": 0,
+            "recalcStyleDuration": 0.000071,
+            "heapUsed": 60502672,
+            "nodes": 960,
+            "listeners": 769,
+            "layoutCount": 0
+          }
+        }
+      },
+      "delta": {
+        "cpuMs": -8.7,
+        "scriptMs": -6.2,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "heapKb": -173,
+        "nodes": -21,
+        "listeners": -53
+      },
+      "cpuOverheadPercent": -57.7,
+      "cpuOverheadOfWallClockPercent": -0.11
+    }
+  ],
+  "latency": {
+    "chars_2000": {
+      "count": 2,
+      "min": 7,
+      "p50": 38,
+      "p95": 38,
+      "max": 38
+    },
+    "chars_10000": {
+      "count": 2,
+      "min": 10,
+      "p50": 14,
+      "p95": 14,
+      "max": 14
+    },
+    "chars_50000": {
+      "count": 2,
+      "min": 31,
+      "p50": 34,
+      "p95": 34,
+      "max": 34
+    },
+    "chars_200000": {
+      "count": 2,
+      "min": 113,
+      "p50": 129,
+      "p95": 129,
+      "max": 129
+    },
+    "withOneCitation": {
+      "count": 1,
+      "min": 426,
+      "p50": 426,
+      "p95": 426,
+      "max": 426
+    }
+  },
+  "vault": [
+    {
+      "facts": 100,
+      "list": {
+        "count": 3,
+        "min": 3,
+        "p50": 3,
+        "p95": 5,
+        "max": 5
+      },
+      "audit": {
+        "count": 2,
+        "min": 11,
+        "p50": 43,
+        "p95": 43,
+        "max": 43
+      }
+    },
+    {
+      "facts": 1000,
+      "list": {
+        "count": 3,
+        "min": 23,
+        "p50": 23,
+        "p95": 23,
+        "max": 23
+      },
+      "audit": {
+        "count": 2,
+        "min": 32,
+        "p50": 94,
+        "p95": 94,
+        "max": 94
+      }
+    },
+    {
+      "facts": 10000,
+      "list": {
+        "count": 3,
+        "min": 198,
+        "p50": 208,
+        "p95": 214,
+        "max": 214
+      },
+      "audit": {
+        "count": 2,
+        "min": 214,
+        "p50": 747,
+        "p95": 747,
+        "max": 747
+      }
+    }
+  ],
+  "chrome": "C:\\Users\\tejar\\.cache\\puppeteer\\chrome\\win64-148.0.7778.97\\chrome-win64\\chrome.exe"
+}
