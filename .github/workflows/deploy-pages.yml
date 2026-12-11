@@ -1,0 +1,84 @@
+name: Deploy AI Guard Web Preview to GitHub Pages
+
+on:
+  push:
+    branches: ['master']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Create static web preview landing page
+        run: |
+          cat << 'EOF' > dist/index.html
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1" />
+              <title>AI Guard — Deterministic Browser Verification (Web Preview)</title>
+              <link rel="stylesheet" href="./ui/shared/app.css" />
+              <style>
+                .preview-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+                .preview-frame { width: 100%; height: 680px; border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; background: #0f1117; margin-top: 16px; }
+                .badge-note { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); }
+              </style>
+            </head>
+            <body class="page">
+              <div class="app">
+                <div class="wrap stack">
+                  <div class="card">
+                    <span class="badge-note">Zero-AI Deterministic Engine · Web Preview</span>
+                    <h1 style="margin-top:10px">AI Guard — Chrome Extension UI Preview</h1>
+                    <p>
+                      AI Guard is a local-first Chrome Manifest V3 extension that verifies AI answers deterministically against stored facts, requirements, arithmetic checks, and citations. Because Chrome extension APIs (<code>chrome.storage</code>, <code>chrome.tabs</code>) only run inside an installed browser extension, this hosted site previews its actual built UI surfaces.
+                    </p>
+                    <div class="preview-nav">
+                      <button class="btn primary" onclick="loadView('./ui/privacy/index.html')">Privacy Model &amp; Controls</button>
+                      <button class="btn" onclick="loadView('./ui/dashboard/index.html')">Audit Dashboard</button>
+                      <button class="btn" onclick="loadView('./ui/sandbox/index.html')">Verification Sandbox</button>
+                    </div>
+                  </div>
+                  <iframe id="preview" class="preview-frame" src="./ui/privacy/index.html" title="AI Guard UI Preview"></iframe>
+                </div>
+              </div>
+              <script>
+                function loadView(url) {
+                  document.getElementById('preview').src = url;
+                }
+              </script>
+            </body>
+          </html>
+          EOF
+          touch dist/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
